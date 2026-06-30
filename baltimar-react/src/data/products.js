@@ -1,0 +1,125 @@
+
+export const catalogueProducts = [
+  { produit: 'Huile de palmiste raffinée',             marque: 'Palmiste RBD',           emballage: 'V',                       utilisation: 'Glacerie, Fromagerie et Cosmétique.' },
+  { produit: 'Oléine de Palme',                        marque: 'Oléine de Palme',         emballage: 'V',                       utilisation: 'Friture' },
+  { produit: 'Huile de Palme Raffinée',                marque: 'Palme 38-40',             emballage: 'V et C',                  utilisation: 'Margarinerie, biscuiterie' },
+  { produit: 'Huile de Tournesol raffinée',            marque: 'Vitaflore',               emballage: '',                        utilisation: '' },
+  { produit: 'Palme 34-36',                            marque: 'Palme 34-36',             emballage: 'C et V',                  utilisation: 'Confiserie, Biscuiterie' },
+  { produit: 'Palme 40-42',                            marque: 'Palme 40-42',             emballage: 'V et C',                  utilisation: 'Margarinerie, biscuiterie' },
+  { produit: 'Palme 45',                               marque: 'Palme 45',                emballage: 'V',                       utilisation: 'Margarinerie' },
+  { produit: 'Palme 44-47',                            marque: 'Palme 44-47',             emballage: 'V',                       utilisation: 'Margarinerie' },
+  { produit: 'Palme 46-48',                            marque: 'Palme 46-48',             emballage: 'V et C',                  utilisation: 'Margarinerie et Bouillon cube' },
+  { produit: 'Soja 34-36',                             marque: 'Soja 34-36',              emballage: 'V et C',                  utilisation: 'Margarinerie, Confiserie, Biscuiterie, Agent texturant en cosmetique' },
+  { produit: 'Soja 40',                                marque: 'CIPSO',                   emballage: 'C et V',                  utilisation: 'Crémerie' },
+  { produit: 'Soja 48-50',                             marque: 'HSD48',                   emballage: 'C',                       utilisation: 'Margarinerie et bouillon cube' },
+  { produit: 'Stéarine de palme',                      marque: 'VITALITE',                emballage: 'C',                       utilisation: 'Bouillon cube et Savonnerie' },
+  { produit: 'Super Oléine de Palme',                  marque: "Frity's 100 / Palmarosa", emballage: 'Bidon 10 Litres',         utilisation: 'Friture' },
+  { produit: 'Huile de soja + Oléine de Palme',        marque: "Frity's 110",             emballage: 'Bidon 10 Litres',         utilisation: 'Friture' },
+  { produit: 'Huile de soja raffinée',                 marque: 'Vitaflore',               emballage: 'Bidon de 5 ou 10 litres', utilisation: 'Friture, Sauces, Assaisonnement' },
+  { produit: 'Soja fortement hydrogénée',              marque: 'SFH',                     emballage: 'C',                       utilisation: 'Margarinerie, Biscuiterie, Chocolat industriel' },
+  { produit: 'Palmiste 32-34',                         marque: 'NADIR',                   emballage: 'C et V',                  utilisation: "Biscuiterie, Chocolat d'enrobage, Margarines," },
+  { produit: 'Palmiste 36-39',                         marque: 'Palmiste 36-39',          emballage: 'C et V',                  utilisation: 'Enrobages, Barres chocolatées' },
+  { produit: 'Stéarine de palmiste totalement hydrogénée', marque: 'CBS',                 emballage: 'C',                       utilisation: 'Chocolaterie' },
+  { produit: 'Stéarine de palme totalement hydrogénée',marque: 'SPFH',                    emballage: 'C',                       utilisation: 'Biscuiterie, Chocolaterie, Margarinerie' },
+  { produit: 'Oleine de palme totalement hydrogénée',  marque: 'Obi 1',                   emballage: 'C',                       utilisation: 'Chocolaterie' },
+]
+
+export const utilisationGroups = [
+  {
+    label: 'Friture',
+    keywords: ['friture'],
+    img: '/images/Friture.jpg',
+    avantages: [
+      'Haute stabilité oxydative.',
+      'Durée de vie prolongée en friture.',
+      'Goût neutre et arôme propre.',
+    ],
+  },
+  {
+    label: 'Margarinerie',
+    keywords: ['margarinerie', 'margarines'],
+    img: '/images/Margarinerie.jpg',
+    avantages: [
+      'Excellente plasticité et performance de feuilletage.',
+      'Manipulation et aération de la pâte améliorées.',
+      'Profil de fusion stable pour des textures feuilletées.',
+      'Grande stabilité lors de la cuisson.',
+    ],
+  },
+  {
+    label: 'Biscuiterie / Confiserie',
+    keywords: ['biscuiterie', 'confiserie'],
+    img: '/images/Confiserie_Biscuiterie.jpg',
+    avantages: [
+      'Texture lisse et comportement de fusion contrôlé.',
+      'Maintien de la brillance pour les enrobages chocolatés.',
+      'Solutions économiques de remplacement du beurre de cacao.',
+    ],
+  },
+  {
+    label: 'Chocolaterie / Enrobages',
+    keywords: ['chocolat', 'enrobage', 'barres chocolat'],
+    img: '/images/chocolat.jpg',
+    avantages: [
+      'Maintien de la brillance en enrobage.',
+      'Résistance au blanchiment.',
+      'Comportement de fusion précis.',
+    ],
+  },
+  {
+    label: 'Alternatives Laitières',
+    keywords: ['crémerie', 'glacerie', 'fromagerie'],
+    img: '/images/Alternatives_Laitieres.png',
+    avantages: [
+      'Texture crémeuse avec fusion contrôlée.',
+      'Fonctionnalité lipidique constante.',
+      'Optimisation des coûts.',
+    ],
+  },
+  {
+    label: 'Conserveries',
+    keywords: ['bouillon'],
+    img: '/images/Conserverie.jpg',
+    avantages: [
+      "Protection naturelle contre l'oxygène.",
+      "Améliore l'intensité du goût.",
+      'Texture plus riche et onctueuse.',
+    ],
+  },
+  {
+    label: 'Cosmétique & Non Alimentaire',
+    keywords: ['cosmétique', 'cosmetique', 'savonnerie', 'texturant'],
+    img: '/images/application_non_alimentaire.png',
+    avantages: [
+      'Bases cosmétiques de haute pureté.',
+      'Propriétés émollientes supérieures.',
+      'Ingrédients certifiés.',
+    ],
+  },
+]
+
+
+export const bdProducts = [
+  { produit: 'Huile de palmiste raffinée',             marque: 'Palmiste RBD',           emballage: 'V',                       applications: ['Alternatives Laitières', 'Applications Non Alimentaires'] },
+  { produit: 'Oléine de Palme',                        marque: 'Oléine de Palme',         emballage: 'V',                       applications: ['Friture'] },
+  { produit: 'Huile de Palme Raffinée',                marque: 'Palme 38-40',             emballage: 'V et C',                  applications: ['Boulangerie', 'Confiserie / Biscuiterie'] },
+  { produit: 'Huile de Tournesol raffinée',            marque: 'Vitaflore',               emballage: '',                        applications: [] },
+  { produit: 'Palme 34-36',                            marque: 'Palme 34-36',             emballage: 'C et V',                  applications: ['Confiserie / Biscuiterie'] },
+  { produit: 'Palme 40-42',                            marque: 'Palme 40-42',             emballage: 'V et C',                  applications: ['Boulangerie', 'Confiserie / Biscuiterie'] },
+  { produit: 'Palme 45',                               marque: 'Palme 45',                emballage: 'V',                       applications: ['Boulangerie'] },
+  { produit: 'Palme 44-47',                            marque: 'Palme 44-47',             emballage: 'V',                       applications: ['Boulangerie'] },
+  { produit: 'Palme 46-48',                            marque: 'Palme 46-48',             emballage: 'V et C',                  applications: ['Boulangerie', 'Conserveries'] },
+  { produit: 'Soja 34-36',                             marque: 'Soja 34-36',              emballage: 'V et C',                  applications: ['Boulangerie', 'Confiserie / Biscuiterie', 'Applications Non Alimentaires'] },
+  { produit: 'Soja 40',                                marque: 'CIPSO',                   emballage: 'C et V',                  applications: ['Alternatives Laitières'] },
+  { produit: 'Soja 48-50',                             marque: 'HSD48',                   emballage: 'C',                       applications: ['Boulangerie', 'Conserveries'] },
+  { produit: 'Stéarine de palme',                      marque: 'VITALITE',                emballage: 'C',                       applications: ['Conserveries', 'Applications Non Alimentaires'] },
+  { produit: 'Super Oléine de Palme',                  marque: "Frity's 100 / Palmarosa", emballage: 'Bidon 10 Litres',         applications: ['Friture'] },
+  { produit: 'Huile de soja + Oléine de Palme',        marque: "Frity's 110",             emballage: 'Bidon 10 Litres',         applications: ['Friture'] },
+  { produit: 'Huile de soja raffinée',                 marque: 'Vitaflore',               emballage: 'Bidon de 5 ou 10 litres', applications: ['Friture'] },
+  { produit: 'Soja fortement hydrogénée',              marque: 'SFH',                     emballage: 'C',                       applications: ['Boulangerie', 'Confiserie / Biscuiterie'] },
+  { produit: 'Palmiste 32-34',                         marque: 'NADIR',                   emballage: 'C et V',                  applications: ['Confiserie / Biscuiterie', 'Boulangerie'] },
+  { produit: 'Palmiste 36-39',                         marque: 'Palmiste 36-39',          emballage: 'C et V',                  applications: ['Confiserie / Biscuiterie'] },
+  { produit: 'Stéarine de palmiste totalement hydrogénée', marque: 'CBS',                 emballage: 'C',                       applications: ['Confiserie / Biscuiterie'] },
+  { produit: 'Stéarine de palme totalement hydrogénée',marque: 'SPFH',                    emballage: 'C',                       applications: ['Confiserie / Biscuiterie', 'Boulangerie'] },
+  { produit: 'Oleine de palme totalement hydrogénée',  marque: 'Obi 1',                   emballage: 'C',                       applications: ['Confiserie / Biscuiterie'] },
+]
